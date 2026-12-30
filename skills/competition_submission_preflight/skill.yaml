@@ -1,0 +1,124 @@
+name: competition_submission_preflight
+title: Competition Entry and Submission Preflight
+description: Choose and decide whether joining a competition or hackathon can reach the prize zone by applying the user stated selection filters before naming a candidate and checking launch status, prize table, category and bonus eligibility, leaderboard and the evaluation harness, prove judge facing dependencies such as deploy account, admin access, a usable token route, free trial and promotional credit payment and identity gates, installation link and live demo video before building deep, run comparable experiments with a fixed evaluation set, a benchmark parity contract covering manifest, metric reference, scorer and native sample rates, oracle versus realizable selection mechanism, fully labelled score reports, baseline anchor, licence, cloud GPU and official data use clarifications, unseen entity generalization, smoke tested runtime and CPU checks, then verify the entry against the official scorer, format rules, archive contents, upload route and claimed numbers before spending a
+  submission attempt, never offering a checkpoint worse than the account incumbent best, and reverifying a pre-existing archive against the expected output manifest before upload, and starting root cause analysis unasked after a failed submission instead of re-uploading identical bytes.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/MEMORY.md
+  - message:assistant-msg-edf72e12-3212-7850-18b8-a0c8481a4578
+  - message:assistant-msg-4f830b6f-754d-96c2-12b6-e9b9e684a681
+  - message:assistant-msg-b2eeaa8c-17cc-cf53-508e-cd3646464811
+  - message:assistant-msg-a8425fbd-75c1-775d-99af-a8a819244224
+  - message:assistant-msg-01a2836a-cd61-755a-ac86-9d26be30e7ac
+  - message:ff776504-13c5-471f-8588-90b1d30ba802
+  - message:assistant-msg-1779025d-0ce8-73ee-7368-18dba3755e29
+  - message:23bc90da-d0c9-4199-bcf1-ec698b4ddba2
+  - message:3e0701e7-3dcb-47e6-8bd1-21769abdc27a
+  - message:assistant-msg-48b3ae53-c9be-fd51-ce2c-45e582651354
+  - message:c5b79e62-9ac1-4fdd-a7fd-b39aa13a5a87
+  - message:assistant-msg-d8eb7e12-0484-8192-00bb-07639f321894
+  - message:assistant-msg-92ab58c3-babf-459a-811a-9b024f6d9e96
+  - message:assistant-msg-5009ac3f-1019-70a3-8f82-60b0fbae98a4
+  - message:assistant-msg-01a2912c-cc5b-74fb-8776-1f8ab94178d1
+  - message:57e69e88-81fb-4fe1-97f1-31dbe338bfc1
+  - message:66e9f8f5-b920-4257-b275-4a4c26043886
+  - message:48647e3a-1b0f-40b0-8ac1-97b7adeb5d09
+  - message:f78099c7-cd4a-45ad-bb24-bfbb33ea66d5
+  - message:69342db3-b345-480a-a4fe-baee37beb0ac
+  - message:ba3958c2-19f2-4c7a-89e2-18877d437878
+  - message:9c41b519-3cc7-48ea-bcf8-51b83afa4b28
+  - message:364cab1b-9069-4389-9346-8a6fc676835d
+  - message:f0081133-c798-4413-bedb-755c8afe5e8c
+  - message:460ab3ff-8314-4b5a-bd48-6d210ed158e4
+  - message:6500cde1-5d18-504e-bfac-c2125926b9fa
+  - message:3d5ea6c6-7b3e-4cb5-95ca-3e941af8c547
+  - message:a4282858-d965-499f-8e3e-96cb7c8e29d0
+  - message:c6eadb42-5e8d-45c7-af3e-ad845a1a9f75
+  - message:f7f2e035-aea4-493f-ad5d-380b04441177
+  - message:assistant-msg-01a29633-34d3-7e05-80a3-02711c7a9b82
+  - message:d2c66cee-4e45-468f-b388-335ecc4188a5
+  - message:assistant-msg-01a29636-6e20-71d8-8c6a-a798fc13e480
+  - message:3e08e38e-eba5-45ec-84c0-b1a981079764
+  - message:b9a48086-cc6c-4588-8f40-c90510063dd5
+  - message:9ff6664a-fbd4-4124-bfb2-5a8f80ffdaa5
+  - message:0e6a380e-64da-487c-ac37-f09edf4662a8
+  - message:acdbb609-2a9a-4917-9811-b8e1414d3ab2
+  - message:4e6b69b4-fa51-4965-8f14-0e4aeb3a8907
+  - message:95e26498-3a1c-4d4f-96a8-620dd5fe0ea2
+  - message:25439c83-f07d-49c1-8d01-f0e69e84aac7
+  - message:2d2384a5-f612-4751-a9dc-5557f5c73ce1
+  - message:assistant-msg-31f33810-94dd-577e-c5aa-715c5e721c2c
+  - message:assistant-msg-cc87f6c3-aa15-8ca6-afdb-2038de1b5e96
+  - message:assistant-msg-3b1f6985-9771-51e6-af2b-784211c608f7
+  - message:e50975d1-2e6b-43d4-a3da-b1fe810fd24a
+  - message:assistant-msg-e6e38fad-dc73-543f-9207-9b957f28c548
+  - message:14da419d-59c7-4c4a-8c7d-1fc100edd9e8
+  - message:222efe97-ac02-4fc4-8454-6b0d7c3c5cc9
+  - message:41bf4bca-34b0-4317-b030-644db95cee4e
+  - message:c7f4ba7a-af60-479b-b615-c1d2cc6bd655
+  - message:630fe087-5b74-49d0-964f-5bac09dc0572
+  - message:559730e2-d7d3-45bb-8801-082fec5f4302
+  - message:94dd6178-86ed-42a1-9257-bc3f2bfd25be
+  - message:cd49fae5-ec74-427d-967f-1918135f810b
+  - message:1acb8da1-9619-4cf3-bfe3-f5d07c9c95c3
+  - message:27b4dfa0-9213-413a-a14d-25ccd19a55d8
+  - message:d06b1e40-e6de-4937-8f7e-2a0d0b76ec0e
+  - message:6c8704a4-a270-4836-9a74-d2ccdaa6fdd5
+  - message:assistant-msg-22eb3e75-fac5-e291-ee1e-58c2a3381105
+  - message:8a592c76-e1cb-4cbc-8a06-66d2e1e01683
+  - message:4b1dafda-daad-4161-8bcb-c4d164a9e2b2
+  - message:abbbec2d-4f44-4dc4-98cb-aadec53e4f7e
+  - message:033074db-7ac8-4b7d-a749-d9ded89cc248
+  - message:2b1f9325-9bbd-492d-9c87-8243e22900cd
+  - message:dab544f2-d5c0-49f7-a674-f51d1508fd5f
+  - message:2d16a4a1-a98a-4743-9d93-78c64c3a9525
+  - message:1f8db704-85c6-4882-b174-f218d9c04af0
+  - message:601252f2-16bd-4328-ab93-5042f24eed19
+  - message:44cc4619-4ae4-411a-acc0-a0cd9a0b496f
+  - message:assistant-msg-01a2ab67-a49f-762a-83d7-f6b6c4d756fe
+  - message:assistant-msg-a535513a-83d5-618a-96d6-8a550b5720be
+  - message:cc0f70d4-c465-4951-81ac-8cbf959cd291
+  - message:assistant-msg-01a2abd3-3598-7f20-9e80-a3bceec06cc3
+  - message:4e564312-03e6-456b-b6b9-c4508eccf7ad
+  - message:e92464b4-7269-45d8-9d55-7b72a2335c8a
+  - message:e7673ee3-2bf5-4f3d-9c47-c219f883442f
+  - message:f59fd30b-b696-42f7-adb8-2d384a3b809c
+  - message:c677dc2f-67d6-427c-a212-ed8d316bc9da
+  - message:assistant-msg-939e1969-adc5-6c89-8e3b-3fbbad12978d
+  - message:283b4e1d-02ab-4ec8-b9b8-c571b30c2afb
+  - message:assistant-msg-dba28eac-6107-2b8a-7ace-f0e0db21ac4d
+  - message:ecfea7ba-1a83-42a8-b475-f11421619781
+  - message:assistant-msg-01a2bc48-d6a2-7660-a09a-5aa1d1b6c033
+  - message:ff668859-d983-42a4-80ad-1f549aa79a71
+  - message:da9af182-0b97-4237-9017-13842e606c46
+  - message:cdb74c03-5ff5-422d-8b7e-ddefb0b43fdf
+  - message:be0c8263-439b-4394-bd20-8885e7f2633f
+  - message:8a055e56-e548-487a-b2d9-88b736a2064b
+  measurement:
+    proxy_metric_id: first_submission_acceptance_rate
+    success_criterion: Over the window, every competition submission made after this skill installs is accepted or running on its first attempt with no rejection for archive compression, file size route, internal layout or platform input path, each was checked with the official scorer or validator before submitting, and every number claimed in the writeup, demo or video matches the final artifact displayed output with ablation or rejected variant scores labelled in the artifact itself. Every competition joined in the window also has a recorded pre join check of launch status, prize table, leaderboard score at the last paid rank and harness audit, with a stated path into the prize zone, a decision not to join or to stop, or a recorded user override after plain disclosure of the odds. Every hackathon or build entry also proves its judge facing dependencies early, with deploy account, admin access, token route and a smoke install or deployment checked before deep building, mock demo material
+      labelled as draft and replaced with live footage, and a kill checkpoint set well before the deadline if no judge testable link exists. Every credential the user is asked to create has a verified usable path first, naming the exact credential, account, scope, entry store and consuming tool, with no token created before its capture route is ready and no value saved where the consuming tool cannot read it. Experiment reports in the window label every score with method and configuration, evaluation set name and item count, local or public origin and the same set baseline, change one variable per round from a named anchor, and gate external models on code and weights licence, official data use clarifications by data class and actual CPU, memory and time before building, prove transfer to unseen scored entities with per entity, leave one entity out and external unseen checks before building a test submission, and brief delegated uploads with exact file name, size, checksum, note, notification,
+      quota and selection rule in a browser that can access the file. Every hackathon entry also maps each prize category and bonus to its official eligibility criteria against the actual entry before building or claiming it. Experiment batches sanity check raw output ratio, format and applied parameters before scoring, quote durations only from a measured smoke test with required inputs and free memory checked, present an ordered one parameter tuning plan before a multi round sequence, and report the full breakdown of every candidate with metrics, licence and blocked reasons in the first message rather than a winner only line. If no competition submission occurs in the window, the result is inconclusive rather than a failure. Every free trial, free quota or promotional credit route also records before signup whether activation needs a payment method, a charge or hold, automatic recharge, identity verification or a phone check, with the purpose and stopping cost stated before any consent
+      choice. Every candidate named as a pick in the window also passes the user stated selection filters recorded before naming, including prize size, monitorable scoring, exclusions and required prize zone chance, with capability and resources including free GPU routes and problem tractability inventoried, and a baseline gap to the paid ranks shown. When no candidate passes, the report is an honest no pick with gap numbers rather than a low odds name presented for entry. Every benchmark comparison in the window also records its parity contract, exact manifest source and selection rule, item ids, metric reference, scorer version and weights, preprocessing, native input and output sample rates and sample domain parameters, with generation input never resampled to a convenience rate and sample domain parameters rescaled when native rates differ. No valid checkpoint worse than the account incumbent best is offered for submission or spends quota or final selection, and competition data is fetched
+      into the workspace through the official API or own browser login before any download is routed through the user PC. Every reported score also names its selection mechanism, with per item oracle scores labelled ceilings and never compared with the incumbent, the realizable global or proxy configuration ranked on the full development set before a test artifact is built, all metrics reported for one configuration with reference, set, count and aggregation, and multi reference or diagnostic scorer reports opening with the input identity row. A workspace file too large for the direct upload route is transferred through approved storage and linked in the same turn before browser takeover is asked for. Every pre-existing archive is diffed against the expected output manifest before the submission dialog opens, name and size alone never clear it, and a failed entry is attributed to a named artifact only when the platform page ties them together. Every failed submission starts root cause analysis
+      unasked with a named next check, comparing per file content properties the harness may gate on against a known accepted submission and reading the scorer log where one exists. No attempt is spent re-uploading identical bytes as a correction, and a transient fault hypothesis is not used to spend quota without log support.
+    window_days: 30
+  needs_review: false
+  rationale: 'In one day, submission mechanics failed across two platforms while the underlying work was sound. Speaking Fast and Slow submission id-3601 failed scoring because the organiser unzip could not extract an LZMA zip, after the 648 MB artifact had already hit a browser file grant limit below 410 MB and an HTTP 413 from built in storage, forcing a Drive to PC route. The per phoneme method also missed the 1.7x length gate on 11 percent of clips and only official scorer runs on trimmed dev data revealed the real method ranking. The Kaggle NFL notebook first failed on a guessed input path because data mounts under a nested competitions folder. Skill search found no covering method: file_uploads is about S3 and presigned URLs for building upload features, and file_hosting covers sharing files with people, not organiser format gates, scorer preflight or attempt quotas. This skill encodes the recovered sequence as a reusable preflight so the next entry proves scorer, archive and upload
+    route before spending an attempt. Updated 2026-12-18 after a submitted writeup entry needed a post submission clarification because the public notebook displayed an unlabelled ablation score beside the stronger final claim in the writeup. The claim was correct locally, but a judge reading the artifact could not tell which number was final, so the skill now requires claim to artifact cross checking and in artifact labelling of ablation and rejected results before submitting. Updated 2026-12-19 because the skill covered submission mechanics but not the join decision, and skill search for joining and prize zone did not return it. The user formalised a standing rule that before joining any competition the agent must check whether reaching the prize zone is possible, audit scope, rules, data, code and harness, and stop at once when there is no prize zone path, after a submitted entry ranked outside the paid ranks with the harness still unaudited. The skill now opens with that join and stop
+    gate and its title and description name it. Updated 2026-12-20 because a hackathon entry the user chose to enter despite a very large participant count was built to a locally passing draft and a mock demo video before the deploy dependency was proved. Deployment then waited on a scoped platform token and unverified admin access to the target site, the judge installation link did not exist, and the mock video still had to be replaced with live footage close to the deadline. Skill search for hackathon deploy and judge installation also did not return this skill. The description now names hackathons and judge facing dependencies, and the skill requires a smoke deploy, secure token route, live footage plan and a pre deadline kill checkpoint before deep building, while respecting a user decision to enter low odds after plain disclosure. Updated 2026-12-21 after the token route and experiment reporting both failed in one day. A scoped platform token was created but its value was not saved,
+    a replacement was saved through a connector card the deploy CLI could not read, and the user had to ask which token was meant and where to take it before deployment succeeded. Separately, days of tuning one audio method drew a direct complaint that other models had not been searched earlier, candidate models were proposed before licence, data locality and GPU versus CPU feasibility were settled, an execution risk warning was offered as a choice before it was explained, and scores were reported bare enough that the user repeatedly asked which set, how many files, whether comparisons were apple to apple, which model and whether a round had fallen back to the baseline anchor. The skill now proves the credential usable path before creation, widens the method search early, gates external models before building, and requires fixed set, one variable, anchor fallback and fully labelled score reporting. Updated 2026-12-21 later the same day after evaluation transfer, data use and upload delegation
+    failed together. Two submissions tuned on a small development set scored below the incumbent on unseen test entities and the headline report omitted a tracked metric the user then had to ask for, a cloud GPU reading was rejected before the official discussion was checked and then reversed for development data while test data stayed unclarified, the user had to supply leave one entity out and external unseen validation and raise using test inputs as a local proxy, and a large file dialog was opened in a browser without the file granted or the known file details in the brief until the user redirected it to their PC. The skill now checks organiser clarifications by data class, gates entity shift sensitive methods on per entity transfer, limits test input proxy use to what the rules allow, and requires a complete upload brief in a browser that can access the file. Updated 2026-12-22 after bonus eligibility, runtime estimation, batch validity and breakdown reporting failed in one window.
+    A hackathon bonus path assumed during building proved ineligible for the actual entry, narrowing the prize path late. A heavy model chosen on datasheet ranking was quoted at one to three hours before any smoke test, then one clip extrapolated to about thirty nine hours for the set, with free memory near zero and required input metadata missing locally. Three benchmark batches produced invalid numbers from an output format misread, a resample bug and a library binding that silently ignored the tempo setting, each caught only after scoring. Winner only result lines twice made the user ask for the breakdown, tuning started before an ordered step plan until the user stopped it twice, and execution risk choices were offered as labels without the plain explanation. The skill now maps category and bonus eligibility to the actual entry, smoke tests before quoting duration, sanity checks raw output and applied parameters before scoring with resumable batch manifests, writes the tuning step plan
+    first, and requires the full candidate breakdown in the first report. Updated 2026-12-23 after free routes gated on payment and identity in the same day. A promotional credit consent choice was offered before its purpose was explained and the user had to ask what it was for, and a free quota route then required a payment method, leaving the user asking whether it charged and which payment routes worked. The skill proved credential routes but did not separate payment method to activate, charge or hold now, automatic recharge and identity verification attempts behind a free headline, so it now verifies those gates before signup or consent. Updated 2026-12-24 after candidate selection repeatedly violated the stated filters in one sitting. Asked for one big prize competition with a real top three path, the agent named in sequence a small prize entry at twenty to thirty percent, a writeup judged entry at three to five percent, and a leaderboard entry at one to three percent, each removed
+    only after the user restated a filter, then assessed capability without counting free GPU routes until corrected, and later named a heavy problem type the user immediately discarded. The skill gated joining but not naming, so it now applies every stated filter before a candidate is presented, inventories capability including free GPU and tractability, and requires an honest no pick with gap numbers when nothing projects near the paid ranks. Updated 2026-12-25 after benchmark parity, a worse checkpoint and the data route each needed user correction in one day. A dev100 comparison resampled generation input to a convenience rate while the user PC run kept the native rate, so scores disagreed for hours across manifest selection, metric reference and scorer questions until the user diagnosed the sample rate difference and set the rule that input sample rate equals output sample rate. Separately a valid full run far worse than the account incumbent was presented with a submit choice the user
+    had to refuse twice, and competition data was routed to download on the user PC because the account was logged in there until the user directed the official API and own browser login instead. The skill required a fixed set, official scorer data preparation and full breakdowns, but did not freeze manifest, reference, scorer and native rates as one parity contract, gate submission against the incumbent best, or fetch data workspace side first, so it now does all three. Updated 2026-12-26 after an oracle score was treated as a realizable candidate. A supplied script selected among six parameters per clip against the development reference and its final selected score was celebrated as above the incumbent, a test artifact was then built from a single configuration chosen on a smaller set and presented as submitting, and the user had to stop the single configuration build, ask which set the winner came from, and supply the full set ranking himself. The same day terse score reports without
+    reference or selection labels forced repeated follow ups on which reference, natural or slow, and why output exceeded input, and a too large workspace archive was met with a browser takeover request until the user directed an approved storage upload first. The skill froze parity fields and gated submission against the incumbent, but did not require identifying oracle versus realizable selection, ranking the realizable configuration on the full set, labelling every score with reference and selection, or starting the storage transfer before asking for takeover, so it now does. Updated 2026-12-29 after a pre-existing submission archive failed the organiser file output check. The archive already existed in storage and on the user''s device, the submission dialog was opened and the user was told to pick and submit it on name and size alone, and the resulting failed entry left the internal structure as the suspected cause with the page not explicitly tying that entry to the named archive.
+    The skill verified archives at build time and the file name and size in the dialog, but did not require reverifying an archive built in an earlier session against the expected output manifest before upload, or stating failed entry linkage uncertainty, so it now does. Updated 2026-12-30 after a submission failed twice with the same error. The rebuild was byte identical to the failed archive, was presented as verified and re-uploaded on a transient fault hypothesis, failed again, and no root cause analysis started until the user asked why nothing was being analysed and suggested the harness checks metadata. The eventual analysis found a per file content property outside the accepted envelope, not container structure. The skill required diffing the archive listing before re-upload, but not starting failure analysis unasked, comparing gated per file content properties, reading the scorer log, or treating identical bytes as no fix, so it now does.'
+  review_after: '2027-01-29T00:47:00+00:00'
+  reviewed_at: '2026-12-30T00:47:00+00:00'
+  run_id: sirun_20261230_recommendation_fork_first_failure_analysis_browser_placement
