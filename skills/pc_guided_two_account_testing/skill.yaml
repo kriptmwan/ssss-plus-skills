@@ -1,0 +1,70 @@
+name: pc_guided_two_account_testing
+title: PC Guided Testing, Signup and Submission
+description: Guide the user through a signup, login, identity check, file submission, capture, API or two account cross tenant test on their own computer, following the user ordered target list when they execute it themselves, naming the exact route, account, live form fields, shell and paste destination, explaining the purpose before any consent step, sending scripts to run on their PC as one complete bundle first, and stating which browser each account lives in before a two account test, and without using the wrong test account, mixing sessions, assuming tool limits, looping a failed login or verification step, claiming completion before live confirmation, or exposing tokens or one time codes in screenshots.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c3840917-1b09-4999-9d52-94f288f1f51c
+  - message:1ebc3b58-370f-43e4-8fb0-01e851367eb1
+  - message:b80e10c9-bb29-459e-86b2-b0539deca391
+  - message:11a04e3f-66dd-4730-8d8a-85e0cdc1bf5d
+  - message:assistant-msg-01a274f5-4f47-7128-8ae0-8dceeffc1c84
+  - message:9e813ada-baae-40a2-b4a0-3e695ad48d65
+  - message:assistant-msg-01a2781e-cac7-7fe6-999c-4007b6f6d0ce
+  - message:25e69836-1e37-4dc3-84ce-5777309d6de6
+  - message:b853afcc-ceb2-4d9d-b46e-5c618895e235
+  - message:184aacd0-4a59-4811-855b-7efbf0127b8b
+  - message:assistant-msg-6b376402-77ef-a11d-3628-772723a0e985
+  - message:assistant-msg-ee369029-30b2-00fd-7e11-d6b8a62ce620
+  - message:assistant-msg-01a278c9-8695-71e3-832d-b872fd3a2cdf
+  - message:assistant-msg-dc2e0320-e915-ddfc-7c36-ef442f3a13bb
+  - message:1fb3309e-4184-46a9-b35f-f8007749126b
+  - message:14cc3337-a6e2-4da9-b0f5-9a399687eb60
+  - message:4997b951-ca55-4a5c-970f-4121312428fd
+  - message:7f1a9077-4116-4aaf-85d5-b2e7d713da5e
+  - message:e50975d1-2e6b-43d4-a3da-b1fe810fd24a
+  - message:3edf251e-d6db-4df7-9a0b-fc184250b770
+  - message:a40dbbfe-26de-460a-a95e-2b35ff0502e9
+  - message:910596e4-7dac-477f-ba37-658df6c44ee0
+  - message:7ff30837-2a50-43bd-99ed-8bdb5993176c
+  - message:bd37b0fa-facd-42c6-847a-acbfbc86fc39
+  - message:2cc55559-1206-4425-afb0-34733e36f0c2
+  - message:cf726055-e691-40ac-8a83-fbb794cacf65
+  - message:a50458a0-f913-4f6a-9353-7d458163c91a
+  - message:84ef84f7-8f26-4920-8969-4b57821e5713
+  - message:2c9ccddb-94d7-40db-9079-5191d1685ef5
+  - message:assistant-msg-bfb576f6-9e9d-5bbc-ad7a-2efb1e17ae86
+  - message:76e582b8-7713-4532-8a24-73ad4f71f33f
+  - message:196bc344-ff4b-4173-a387-29e40449cdf4
+  - message:7d76176d-4010-40b7-858b-5f5eb7990d2a
+  - message:assistant-msg-f6210220-2c60-9e1c-a8cb-7e27f4d132b9
+  - message:120a2e8b-0b41-4da2-9d98-94426da5b30a
+  - message:assistant-msg-01a2b0ed-8648-7d3f-8f9c-839bb8464941
+  - message:53fd4a66-d351-45be-962c-733540c2c1fe
+  - message:a0491740-6178-46b7-bdd8-47779d2ce50d
+  - message:710e68b5-5e84-4676-b5d1-15880e41764e
+  - message:assistant-msg-01a2b573-ad78-79e8-901b-f51d16e70e80
+  - message:assistant-msg-01a2b576-b17d-7e4d-a402-2e3a5980ed11
+  - message:assistant-msg-01a2b57b-396a-7367-99ec-dac254df840b
+  - message:bbe4dd7a-cb76-464c-9d12-0154696aa302
+  - message:397a5da7-26ed-4480-b63d-ba90a7f4cef6
+  - message:795823c9-3d21-402e-a120-90deafb5daae
+  measurement:
+    proxy_metric_id: guided_pc_test_friction_rate
+    success_criterion: Over the window, every PC guided test, single or two account, starts with tool limits verified, the exact required test account identity stated with social sign in ruled out when an alias is required, the signed in identity confirmed before capture, and screenshot and paste hygiene stated before step one. Manual terminal work arrives as one complete tested block, sessions stay separated, and there is no wrong account capture, no mixed capture, no token, key or session identifier pasted or screenshotted, and no repeated clarification caused by incremental command edits or assumed tool UI. Fewer than three guided tests is inconclusive rather than success. Every guided signup, login, identity check or submission also names the exact route and account up front, applies a chosen PC browser route across parallel tasks, explains the purpose and cost before any consent choice, and instructs only on fields verified on the live form. Manual terminal work states shell, folder,
+      file, region and output location in the same message, a signed request baseline is clean before variants are interpreted, and no one time code is pasted in chat or shown in a screenshot. Every script handoff for the user PC also arrives as one complete bundle first, with local imports traced, dependencies, operating system fixes, data layout and run commands included, so the user does not ask for missing modules one file at a time. Every signup with a required alias also verifies the alias is claimed and active with its forwarding destination before signup, a verification message is located before a click is instructed, and after one not arrived or invalid login report the same resend, login or check spam step is not repeated without a diagnosed changed variable, an existing signed in session check, or a reset, park or allowed alternate account decision. Completion is claimed only after live confirmation, with prepared or awaiting a user click reported as that exact state. When the
+      user executes a supplied ordered target list, guidance starts at stage one of the first listed target in that order without a theory recap or a score based skip. The signed in baseline identity is read from the live screen, and form inspection asks for typed field names or a crop excluding hidden inputs and the address bar, with the capture method changed after any token appears instead of repeating the same screenshot request. Every two account test states its placement map first, which browser each account lives in, follows the user chosen placement, verifies the signed in identity in each browser, and closes or moves a wrong browser session before continuing, with no move claimed until the right identity shows there.
+    window_days: 30
+  needs_review: false
+  rationale: In one evening guided cross org test, the instructions assumed two capture projects and two simultaneous sessions before checking the tool plan. The user then reported both accounts mixed in one project and that a guest account allows only one project, so the captures had to be redone sequentially. The same session needed repeated step requests, a plain text search string that the tool query language rejected, and a token appeared in a screenshot before any warning to blur it. Existing unmanaged skills cover IDOR technique and evidence redaction for reports, but neither covers verifying local tool limits first, separating sessions on a single project tool, or guiding one screen at a time with exact verified syntax. This narrow skill encodes that missing guidance sequence without duplicating the IDOR or redaction playbooks. Broadened 2026-12-16 because the same friction recurred outside two account tests within a day. A single account MCP API test was guided as incremental curl
+    and body file edits in PowerShell, producing quoting, missing session header and dropped header errors across many rounds, the user said they did not understand, and a command containing a key fragment was pasted into chat. Separately, two captures were taken on accounts created through social or personal signup after the required researcher alias had been named, so both captures carried ineligibility risk and the mismatch was only found in offline analysis. The skill now covers any PC guided capture or API test, requires identity confirmation before capture, and requires one complete tested command block instead of incremental edits. Updated 2026-12-23 because guided PC friction recurred outside capture tests in one day. A secure entry card for a submission made the user park it, then the PC browser route had to be repeated for each of three pending logins and submissions. An identity consent choice was offered before its purpose was explained, the live form was assumed to have a phone
+    field it did not have, a login card did not name which user it was for, and terminal and secret steps left the user asking where to paste, which shell to use and which region applied, while a one time code and a token bearing screenshot reached chat. A signed request baseline also failed before clock and region were checked. The skill now covers guided signup and submission, names route, account, live fields, shell and paste destination up front, explains purpose before consent, and requires a clean baseline before variant results count. Updated 2026-12-24 after a script handoff for the user PC arrived one file at a time. The user asked for the script to run locally and then had to request the correct version and three further module files in successive messages before a complete bundle with operating system fixes and run instructions was sent. The skill required one complete command block for terminal tests but did not cover tracing local imports for a file bundle, so it now requires
+    the complete bundle first. Updated 2026-12-27 after login and verification loops and a premature completion claim in one window. A signup on a required alias was followed by repeated instructions to click a verification link and check a forwarding inbox the user said three times held no message, before the alias claim state was checked. A platform login stayed invalid across repeated attempts over two days until the user pointed to an already signed in PC browser session. Separately a token renewal was reported as done when the replacement was only prepared and still needed the user Create click. The skill named the exact account and route and verified signed in identity, but did not require alias claim and forwarding verification before signup, locating a verification message before instructing a click, stopping an unchanged retry after one failure, checking an existing session, or separating prepared from verified complete, so it now does. Updated 2026-12-28 after a guided hunt where
+    the user asked twice to be taught so they could execute, supplied an ordered target list, and then had to correct a jump to a later target with a direction to follow the list. The baseline account was also named from the list rather than the live screen and had to be corrected by the user mid test. Form inspection screenshots repeatedly included a token value beside the field names despite blur warnings, because the requested developer tools view contained hidden inputs by design. The skill named exact accounts and screenshot hygiene, but did not require following a user ordered list, reading baseline identity live, or designing form captures that exclude hidden inputs and changing method after a token appears, so it now does. Updated 2026-12-30 after a two account differential test where the user said the second account should be opened in the cloud browser, was told that was happening, and then had to point out it was still open in the PC browser. The skill required separated sessions
+    and live identity verification, but not stating and verifying the per account browser placement map before starting, so it now does.
+  review_after: '2027-01-29T00:47:00+00:00'
+  reviewed_at: '2026-12-30T00:47:00+00:00'
+  run_id: sirun_20261230_recommendation_fork_first_failure_analysis_browser_placement

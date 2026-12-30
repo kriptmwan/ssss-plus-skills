@@ -1,0 +1,2 @@
+# Missing step-up auth -> ATO (user tip, 14 Dec 2026)
+Test on own account only, in-scope programs: change email/password/MFA/API keys in settings WITHOUT current-password or MFA prompt. Chain: stolen session cookie -> change email to attacker -> password reset -> full ATO. Also check: session invalidation after password/email change, email-change confirmation to old address, step-up on disabling MFA / regenerating backup codes / adding passkey. Report draft only, never auto-submit. Related: Nord TC-10.
