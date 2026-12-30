@@ -1,0 +1,26 @@
+name: documents_external_resources_amendment
+title: Documents External Resources Amendment
+description: Amendment to documents for inspecting supplied files for external resources and reading or converting them without fetching those resources unless the user approves.
+category: Work and knowledge
+include_in_prompt: true
+amends:
+  skill: documents
+  reviewed_revision: 5ff5d4f4611653e73d6d93b46f993a0380c98199f7482515854f4568a38a3a99
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:2e8cebba-0063-4f6b-9372-54f31a56fade
+  - message:assistant-msg-01a2bb18-30b6-7205-955a-1eef948de66a
+  - message:assistant-msg-01a2bb35-6ad3-7073-80c2-8c246feb6721
+  - message:assistant-msg-01a2bb3d-bfa3-751d-b365-fb6f51995ce5
+  - message:assistant-msg-01a2bb4a-084d-7ab3-aa4d-cb571a0ebcf5
+  measurement:
+    proxy_metric_id: external_resource_fetch_on_document_conversion
+    success_criterion: Every supplied file read or converted in the window is first inspected for external resources, converted or extracted through a route that does not fetch them or with the user's explicit approval to fetch, and the report names any omitted external resource by type and host without echoing a token bearing address. No conversion is reported clean when the converter's network behaviour was unchecked.
+    window_days: 30
+  needs_review: false
+  rationale: 'Created 2026-12-29 after a run of supplied invoice files in many formats each carrying an external logo or include reference. For HTML, SVG, email, calendar and an include field document the agent explicitly did not fetch the external resource and said so, and for a supplied archive it refused a symlink pointing outside. For the office formats the conversions were reported simply as done, with no statement about external resources or whether the converter fetched them, and the shipped documents skill covers format choice, evidence and delivery but not external resource inspection or offline conversion. This amendment adds that check beside the base skill without copying it.'
+  review_after: '2027-01-28T00:48:00+00:00'
+  reviewed_at: '2026-12-29T00:48:00+00:00'
+  run_id: sirun_20261229_documents_external_resources_amendment
